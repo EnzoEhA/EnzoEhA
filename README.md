@@ -6,11 +6,11 @@
 
 </div>
 
-## 🚀 Sobre
+##  Sobre
 
 Estudante de desenvolvimento de sistemas, Busco oportunidades para aprender, contribuir e crescer na área.
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 <div align="center">
 
